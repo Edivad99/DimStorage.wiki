@@ -1,5 +1,3 @@
-
-
 # DimStorage's guide
 
 First of all I wanted to **thank you**, if you are on this page it means that you are curious about how **DimStorage works**.
@@ -21,8 +19,6 @@ The available operations are as follows:
 - The fourth button, if enabled, allows you to **collect** all the items in the **inventories** in a 3x3 area (by default). **Items in the player's inventory will not be taken!**
 If you want to use this feature to take items on machines like Thermal/Mekanism, be sure to set the output face of the machine **downwards**.
 
-![](https://media.forgecdn.net/attachments/277/258/2020-01-31_17.png)
-
 ## Other information
 
 In DimChest there is an **LED** that changes **color**, this color changes according to the settings that have been configured in the chest, according to an order of importance.
@@ -33,26 +29,29 @@ Once you have finished crafting your DimTablet, in order to use it you will need
 If the DimChest is set to a **private frequency**, and you connect the DimTablet to that DimChest then your DimTablet can **only be used by you**!
 The DimTablet (when enabled) can **take** the items in your inventory and **move** them with extreme speed inside the DimChest connected to your DimTablet.
 
+# Dimensional Tank
+The DimTank is a tank that has the ability to **transfer liquids** from one dimension to another.
+It has a GUI that allows you to configure various parameters:
+- You can change owner, frequency, and lock it (like DimChest)
+- The fourth option is the automatic liquid output, this avoids placing a tube to extract liquid. 
+
+To transfer a liquid from one DimTank to another **is possible** only if the two DimTanks have **different frequencies**.
+
 # Config file
 
 Inside the config folder there is a file called **dimstorage-common.toml**, you can configure the following settings:
 - Allow players to change the DimChest's frequency
 - Allow players to make DimChest private
 - The diameter for the DimChest collecting function
-- The regular expression to take items from the player's inventory with the DimTablet
-## Small suggestion for regular expression
-The regular expression present by default is this:
+- A list of items, which the DimTablet will take from the player's inventory and transfer to the connected DimChest. 
 
-    ^.*_ore.*|diamond|redstone|emerald|cobblestone|coal|lapis_lazuli
-    
-Each **|** indicates an OR condition, in this case all items containing "_ore", diamond, redstone etc. will be taken from the player's inventory.
-Of course, the regular expression can be customized as you wish.
+## Commands
+With the command `/dimstorage list` it is possible to see which items will be taken from the DimTablet.
+
+To **add** an items to the list you have to hold the desired items with your main hand, then write `/dimstorage add`.
+
+To **remove** an items from the list you have to hold the desired items with your main hand, then write `/dimstorage remove`.
+You can still **edit** the list with an **external editor** .
 
 # Upcoming additions
-- Dimensional Tank (to transport liquids)
-- An easier way to select which items are to be picked up by the player's inventory
 - Dimensional Gas Tank (to transport gases)
-
-***
-
-***
