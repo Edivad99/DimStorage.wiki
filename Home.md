@@ -6,8 +6,7 @@ Before we begin, I remind you that the only place where you can find DimStorage 
 
 ## Supported version
 Currently the supported versions are:
-- 1.14.4 (LTS version of Forge)
-- 1.15.2
+- 1.15.2 (LTS version of Forge)
 
 # Dimensional Chest
 DimChest is a **technological** version of the ender chest, with additions that take it to a higher level.
@@ -39,7 +38,7 @@ To transfer a liquid from one DimTank to another **is possible** only if the two
 
 # Config file
 
-Inside the config folder there is a file called **dimstorage-common.toml**, you can configure the following settings:
+Inside the serverconfig folder there is a file called **dimstorage-server.toml**, you can configure the following settings:
 - Allow players to change the DimChest's frequency
 - Allow players to make DimChest private
 - The diameter for the DimChest collecting function
