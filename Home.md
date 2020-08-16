@@ -7,7 +7,7 @@ Before we begin, I remind you that the only place where you can find DimStorage 
 ## Supported version
 Currently the supported versions are:
 - 1.15.2 (LTS version of Forge)
-- 1.16.1
+- 1.16.2
 
 # Dimensional Chest
 DimChest is a **technological** version of the ender chest, with additions that take it to a higher level.
