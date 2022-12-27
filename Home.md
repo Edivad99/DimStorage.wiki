@@ -6,8 +6,7 @@ Before we begin, I remind you that the only place where you can find DimStorage 
 
 ## Supported version
 Currently the supported versions are:
-- 1.16.5
-- 1.17.1
+- 1.19.x
 
 # Dimensional Chest
 DimChest is a **technological** version of the ender chest, with additions that take it to a higher level.
@@ -16,8 +15,6 @@ The available operations are as follows:
 - A button to select **who is the owner** of the chest. If the button shows **public** it means that all players can open that chest, if it **shows your name** it means that only you can open it.
 - There is a text field, which represents the **frequency**, where you can put a **number** from 0 to 999, defualt is 1.
 - There is the possibility to set if the chest should be **locked**, this means that if it is set to Yes, and under the DimChest there is a hopper it will not be able to extract the items (this also applies to AE2/RS imports or servo).
-- The fourth button, if enabled, allows you to **collect** all the items in the **inventories** in a 3x3 area (by default). **Items in the player's inventory will not be taken!**
-If you want to use this feature to take items on machines like Thermal/Mekanism, be sure to set the output face of the machine **downwards**.
 
 ## Other information
 
